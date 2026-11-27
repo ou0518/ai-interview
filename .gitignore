@@ -29,6 +29,12 @@ celerybeat-schedule.db
 .DS_Store
 Thumbs.db
 
+# Interview preparation notes (local only)
+interview-notes.md
+project-q-and-a.md
+engineering-capabilities.md
+ai-application-engineering.md
+
 # Downloaded local tooling and archives
 *.zip
 docker-compose-linux-*
