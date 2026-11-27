@@ -24,7 +24,7 @@
 只需安装并启动 Docker Desktop：
 
 ```bash
-git clone https://github.com/lengbaiy/ai-interview-agent.git
+git clone https://github.com/ou0518/ai-interview.git
 cd ai-interview-agent
 docker compose up -d --build
 ```
